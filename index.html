@@ -2,12 +2,30 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mon site sur Termux</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Bonjour depuis Termux !</h1>
-  <p>Ma première page web tourne sur Android.</p>
+  <header>
+    <h1>Bienvenue sur mon site</h1>
+    <p>Créé et hébergé directement depuis mon téléphone avec Termux.</p>
+  </header>
+
+  <main>
+    <button id="btn-action">Clique ici !</button>
+    <p id="message"></p>
+  </main>
+
+  <script>
+    const bouton = document.getElementById("btn-action");
+    const texte = document.getElementById("message");
+
+    bouton.addEventListener("click", () => {
+      texte.textContent = "Bravo ! Le JavaScript fonctionne parfaitement.";
+    });
+  </script>
 </body>
 </html>
+
 
