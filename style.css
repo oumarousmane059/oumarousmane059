@@ -6,8 +6,9 @@
 
 body {
   font-family: sans-serif;
-  line-height: 1.6;
+  line-height: 1.5;
   color: #333;
+  background-color: #fafafa;
 }
 
 /* Menu */
@@ -16,8 +17,10 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding: 15px 20px;
-  background: #1a202c;
+  background: #111827;
   color: white;
+  position: sticky;
+  top: 0;
 }
 
 nav .logo {
@@ -39,36 +42,29 @@ nav a {
 
 /* Bannière */
 .hero {
-  background: linear-gradient(135deg, #0066cc, #004080);
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
   color: white;
   text-align: center;
-  padding: 60px 20px;
+  padding: 50px 20px;
 }
 
 .hero h1 {
-  font-size: 1.8rem;
-  margin-bottom: 15px;
+  font-size: 1.7rem;
+  margin-bottom: 12px;
 }
 
 .hero p {
-  margin-bottom: 25px;
+  margin-bottom: 20px;
 }
 
-/* Boutons */
 .btn {
   display: inline-block;
-  background: #ff9900;
-  color: #1a202c;
+  background: #f59e0b;
+  color: #111827;
   padding: 12px 24px;
   border-radius: 6px;
   text-decoration: none;
   font-weight: bold;
-}
-
-.btn-whatsapp {
-  background: #25d366;
-  color: white;
-  margin-top: 15px;
 }
 
 /* Sections */
@@ -78,39 +74,75 @@ section {
 }
 
 .fond-gris {
-  background: #f4f4f9;
+  background: #eef2ff;
 }
 
 h2 {
   margin-bottom: 25px;
-  color: #0066cc;
+  color: #1e3a8a;
 }
 
-/* Cartes Services */
-.cartes {
+/* Grille Produits */
+.grille-produits {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
   justify-content: center;
 }
 
-.carte {
+.produit {
   background: white;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 15px;
   width: 100%;
   max-width: 300px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-.carte h3 {
+.produit img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.produit h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.description {
+  font-size: 0.9rem;
+  color: #6b7280;
   margin-bottom: 10px;
 }
 
+.prix {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-bottom: 15px;
+}
+
+.btn-commander {
+  display: inline-block;
+  background: #25d366;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
 footer {
-  background: #1a202c;
-  color: #aaa;
+  background: #111827;
+  color: #9ca3af;
   text-align: center;
   padding: 15px;
   font-size: 0.85rem;
