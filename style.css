@@ -1,32 +1,118 @@
-body {
-  font-family: sans-serif;
-  background-color: #f4f4f9;
-  color: #333;
-  text-align: center;
-  padding: 50px;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-h1 {
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Menu */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #1a202c;
+  color: white;
+}
+
+nav .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+/* Bannière */
+.hero {
+  background: linear-gradient(135deg, #0066cc, #004080);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+/* Boutons */
+.btn {
+  display: inline-block;
+  background: #ff9900;
+  color: #1a202c;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: white;
+  margin-top: 15px;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.fond-gris {
+  background: #f4f4f9;
+}
+
+h2 {
+  margin-bottom: 25px;
   color: #0066cc;
 }
 
-button {
-  background-color: #0066cc;
-  color: white;
-  border: none;
-  padding: 12px 24px;
-  font-size: 16px;
+/* Cartes Services */
+.cartes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.carte {
+  background: white;
+  border: 1px solid #ddd;
   border-radius: 8px;
-  cursor: pointer;
+  padding: 20px;
+  width: 100%;
+  max-width: 300px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
 }
 
-button:hover {
-  background-color: #004c99;
+.carte h3 {
+  margin-bottom: 10px;
 }
 
-#message {
-  margin-top: 20px;
-  font-weight: bold;
-  color: #008000;
+footer {
+  background: #1a202c;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.85rem;
 }
 

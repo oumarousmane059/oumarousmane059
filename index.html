@@ -3,28 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mon site sur Termux</title>
+  <title>Mon Activité - Site Vitrine</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Bienvenue sur mon site</h1>
-    <p>Créé et hébergé directement depuis mon téléphone avec Termux.</p>
+
+  <!-- Menu de navigation -->
+  <nav>
+    <div class="logo">MonEntreprise</div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Bannière d'accueil -->
+  <header class="hero">
+    <h1>Des solutions modernes pour vos projets</h1>
+    <p>Nous accompagnons nos clients avec qualité, rapidité et professionnalisme.</p>
+    <a href="#contact" class="btn">Nous contacter</a>
   </header>
 
-  <main>
-    <button id="btn-action">Clique ici !</button>
-    <p id="message"></p>
-  </main>
+  <!-- Section Services -->
+  <section id="services">
+    <h2>Nos Services</h2>
+    <div class="cartes">
+      <div class="carte">
+        <h3>Service 1</h3>
+        <p>Description claire de votre première prestation ou produit.</p>
+      </div>
+      <div class="carte">
+        <h3>Service 2</h3>
+        <p>Description claire de votre deuxième prestation ou produit.</p>
+      </div>
+      <div class="carte">
+        <h3>Service 3</h3>
+        <p>Description claire de votre troisième prestation ou produit.</p>
+      </div>
+    </div>
+  </section>
 
-  <script>
-    const bouton = document.getElementById("btn-action");
-    const texte = document.getElementById("message");
+  <!-- Section À propos -->
+  <section id="apropos" class="fond-gris">
+    <h2>À propos de nous</h2>
+    <p>Basés à Bangui, nous mettons notre savoir-faire au service de votre réussite depuis plusieurs années.</p>
+  </section>
 
-    bouton.addEventListener("click", () => {
-      texte.textContent = "Bravo ! Le JavaScript fonctionne parfaitement.";
-    });
-  </script>
+  <!-- Section Contact -->
+  <section id="contact">
+    <h2>Contactez-nous</h2>
+    <p>Disponible par téléphone ou directement sur WhatsApp :</p>
+    <a href="https://wa.me" class="btn btn-whatsapp">Écrire sur WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 MonEntreprise - Tous droits réservés.</p>
+  </footer>
+
 </body>
 </html>
 
